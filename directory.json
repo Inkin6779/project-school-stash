@@ -22,6 +22,72 @@
     "name": "Meat Boy"
   },
   {
+    "repo": "pss-gba",
+    "path": "PokemonRuby",
+    "index": "PokemonRuby/index.html",
+    "slug": "PokemonRuby",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: Radical Red",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: Radical Red"
+  },
+  {
+    "repo": "pss-gba",
+    "path": "PokemonLeafGreen",
+    "index": "PokemonLeafGreen/index.html",
+    "slug": "PokemonLeafGreen",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: Radical Red",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: Radical Red"
+  },
+  {
+    "repo": "pss-gba",
+    "path": "PokemonEmerald",
+    "index": "PokemonEmerald/index.html",
+    "slug": "PokemonEmerald",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: Radical Red",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: Radical Red"
+  },
+  {
+    "repo": "pss-gba",
+    "path": "PokemonFireRed",
+    "index": "PokemonFireRed/index.html",
+    "slug": "PokemonFireRed",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: Radical Red",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: Radical Red"
+  },
+  {
+    "repo": "pss-gba",
+    "path": "PokemonSapphire",
+    "index": "PokemonSapphire/index.html",
+    "slug": "PokemonSapphire",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: Radical Red",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: Radical Red"
+  },
+  {
+    "repo": "pss-gba",
+    "path": "PokemonRadicalRed",
+    "index": "PokemonRadicalRed/index.html",
+    "slug": "PokemonRadicalRed",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: Radical Red",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: Radical Red"
+  },
+  {
     "repo": "pss-snes",
     "path": "SuperMarioWorld",
     "index": "SuperMarioWorld/index.html",
