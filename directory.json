@@ -11,6 +11,17 @@
     "name": "Learn To Fly"
   },
   {
+    "repo": "pss-flash",
+    "path": "MeatBoy",
+    "index": "MeatBoy/index.html",
+    "slug": "MeatBoy",
+    "repo_url": "https://github.com/Inkin6779/pss-flash",
+    "title": "Meat Boy",
+    "console": "Flash",
+    "genre": "platformer",
+    "name": "Meat Boy"
+  },
+  {
     "repo": "pss-snes",
     "path": "SuperMarioWorld",
     "index": "SuperMarioWorld/index.html",
