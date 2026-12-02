@@ -1,6 +1,17 @@
 [
   {
     "repo": "pss-flash",
+    "path": "HappyWheels",
+    "index": "HappyWheels/index.html",
+    "slug": "HappyWheels",
+    "repo_url": "https://github.com/Inkin6779/pss-flash",
+    "title": "Happy Wheels",
+    "console": "Flash",
+    "genre": "platformer",
+    "name": "Happy Wheels"
+  },
+  {
+    "repo": "pss-flash",
     "path": "LearnToFly",
     "index": "LearnToFly/index.html",
     "slug": "LearnToFly",
@@ -23,14 +34,36 @@
   },
   {
     "repo": "pss-gba",
+    "path": "PokemonEmerald",
+    "index": "PokemonEmerald/index.html",
+    "slug": "PokemonEmerald",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: Emerald",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: Emerald"
+  },
+  {
+    "repo": "pss-gba",
+    "path": "PokemonFireRed",
+    "index": "PokemonFireRed/index.html",
+    "slug": "PokemonFireRed",
+    "repo_url": "https://github.com/Inkin6779/pss-gba",
+    "title": "Pokemon: FireRed",
+    "console": "GBA",
+    "genre": "adventure",
+    "name": "Pokemon: FireRed"
+  },
+  {
+    "repo": "pss-gba",
     "path": "PokemonLeafGreen",
     "index": "PokemonLeafGreen/index.html",
     "slug": "PokemonLeafGreen",
     "repo_url": "https://github.com/Inkin6779/pss-gba",
-    "title": "Pokemon: Radical Red",
+    "title": "Pokemon: LeafGreen",
     "console": "GBA",
     "genre": "adventure",
-    "name": "Pokemon: Radical Red"
+    "name": "Pokemon: LeafGreen"
   },
   {
     "repo": "pss-gba",
@@ -45,25 +78,14 @@
   },
   {
     "repo": "pss-gba",
-    "path": "PokemonEmerald",
-    "index": "PokemonEmerald/index.html",
-    "slug": "PokemonEmerald",
-    "repo_url": "https://github.com/Inkin6779/pss-gba",
-    "title": "Pokemon: Radical Red",
-    "console": "GBA",
-    "genre": "adventure",
-    "name": "Pokemon: Radical Red"
-  },
-  {
-    "repo": "pss-gba",
     "path": "PokemonRuby",
     "index": "PokemonRuby/index.html",
     "slug": "PokemonRuby",
     "repo_url": "https://github.com/Inkin6779/pss-gba",
-    "title": "Pokemon: Radical Red",
+    "title": "Pokemon: Ruby",
     "console": "GBA",
     "genre": "adventure",
-    "name": "Pokemon: Radical Red"
+    "name": "Pokemon: Ruby"
   },
   {
     "repo": "pss-gba",
@@ -71,21 +93,10 @@
     "index": "PokemonSapphire/index.html",
     "slug": "PokemonSapphire",
     "repo_url": "https://github.com/Inkin6779/pss-gba",
-    "title": "Pokemon: Radical Red",
+    "title": "Pokemon: Sapphire",
     "console": "GBA",
     "genre": "adventure",
-    "name": "Pokemon: Radical Red"
-  },
-  {
-    "repo": "pss-gba",
-    "path": "PokemonFireRed",
-    "index": "PokemonFireRed/index.html",
-    "slug": "PokemonFireRed",
-    "repo_url": "https://github.com/Inkin6779/pss-gba",
-    "title": "Pokemon: Radical Red",
-    "console": "GBA",
-    "genre": "adventure",
-    "name": "Pokemon: Radical Red"
+    "name": "Pokemon: Sapphire"
   },
   {
     "repo": "pss-snes",
